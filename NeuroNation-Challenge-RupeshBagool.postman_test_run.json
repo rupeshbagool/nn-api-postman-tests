@@ -1,0 +1,231 @@
+{
+	"id": "64c7e57d-ab09-4ad0-b021-6a8699774ce3",
+	"name": "NeuroNation-Challenge-RupeshBagool",
+	"timestamp": "2025-10-28T13:30:19.084Z",
+	"collection_id": "40883748-dd3cd657-58f5-476b-8ef7-d275e326d33a",
+	"folder_id": 0,
+	"environment_id": "40883748-a5960fdc-0dc0-4a64-b185-20d08a032130",
+	"totalPass": 8,
+	"delay": 0,
+	"persist": true,
+	"status": "error",
+	"startedAt": "2025-10-28T13:30:16.743Z",
+	"totalFail": 5,
+	"results": [
+		{
+			"id": "b0cdd69a-842e-489e-90cf-bd5f0c44c641",
+			"name": "1.Login - Token Generation",
+			"url": "https://us-central1-nn-api-challenge.cloudfunctions.net/api/login",
+			"time": 445,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Token present": true
+			},
+			"testPassFailCounts": {
+				"Token present": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				445
+			],
+			"allTests": [
+				{
+					"Token present": true
+				}
+			]
+		},
+		{
+			"id": "499532bf-8b11-459d-8eda-84fc2cd478a7",
+			"name": "2.Create Order",
+			"url": "https://us-central1-nn-api-challenge.cloudfunctions.net/api/orders",
+			"time": 202,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Order created successfully": true
+			},
+			"testPassFailCounts": {
+				"Order created successfully": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				202
+			],
+			"allTests": [
+				{
+					"Order created successfully": true
+				}
+			]
+		},
+		{
+			"id": "70434a21-5901-4114-9bcf-50e67a029433",
+			"name": "4.Get Order by ID",
+			"url": "https://us-central1-nn-api-challenge.cloudfunctions.net/api/orders/1761658217640424",
+			"time": 200,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Verify order attributes": true
+			},
+			"testPassFailCounts": {
+				"Verify order attributes": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				200
+			],
+			"allTests": [
+				{
+					"Verify order attributes": true
+				}
+			]
+		},
+		{
+			"id": "aa9cd5c7-f8fe-4e8c-85fb-59ca523ce128",
+			"name": "5.Get All Products",
+			"url": "https://us-central1-nn-api-challenge.cloudfunctions.net/api/products",
+			"time": 190,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Product list returned": true,
+				"Stock values should not be negative": false
+			},
+			"testPassFailCounts": {
+				"Product list returned": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Stock values should not be negative": {
+					"pass": 0,
+					"fail": 1
+				}
+			},
+			"times": [
+				190
+			],
+			"allTests": [
+				{
+					"Product list returned": true,
+					"Stock values should not be negative": false
+				}
+			]
+		},
+		{
+			"id": "c1f86099-844e-46ae-8022-ce7c50a03912",
+			"name": "7.Iterate Products by ID",
+			"url": "https://us-central1-nn-api-challenge.cloudfunctions.net/api/products/999",
+			"time": 174,
+			"responseCode": {
+				"code": 500,
+				"name": "Internal Server Error"
+			},
+			"tests": {},
+			"testPassFailCounts": {
+				"Validate Product Laptop": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Description present when isDetailed=true": {
+					"pass": 2,
+					"fail": 2
+				},
+				"Validate Product Keyboard": {
+					"pass": 0,
+					"fail": 1
+				},
+				"Validate Product Mouse": {
+					"pass": 0,
+					"fail": 1
+				},
+				"Validate Product Tastatür": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				167,
+				176,
+				173,
+				200,
+				174
+			],
+			"allTests": [
+				{
+					"Validate Product Laptop": true,
+					"Description present when isDetailed=true": true
+				},
+				{
+					"Validate Product Keyboard": false,
+					"Description present when isDetailed=true": true
+				},
+				{
+					"Validate Product Mouse": false,
+					"Description present when isDetailed=true": false
+				},
+				{
+					"Validate Product Tastatür": true,
+					"Description present when isDetailed=true": false
+				},
+				{}
+			]
+		}
+	],
+	"count": 1,
+	"totalTime": 1927,
+	"collection": {
+		"requests": [
+			{
+				"id": "b0cdd69a-842e-489e-90cf-bd5f0c44c641",
+				"method": "POST"
+			},
+			{
+				"id": "499532bf-8b11-459d-8eda-84fc2cd478a7",
+				"method": "POST"
+			},
+			{
+				"id": "70434a21-5901-4114-9bcf-50e67a029433",
+				"method": "GET"
+			},
+			{
+				"id": "aa9cd5c7-f8fe-4e8c-85fb-59ca523ce128",
+				"method": "GET"
+			},
+			{
+				"id": "c1f86099-844e-46ae-8022-ce7c50a03912",
+				"method": "GET"
+			},
+			{
+				"id": "c1f86099-844e-46ae-8022-ce7c50a03912",
+				"method": "GET"
+			},
+			{
+				"id": "c1f86099-844e-46ae-8022-ce7c50a03912",
+				"method": "GET"
+			},
+			{
+				"id": "c1f86099-844e-46ae-8022-ce7c50a03912",
+				"method": "GET"
+			},
+			{
+				"id": "c1f86099-844e-46ae-8022-ce7c50a03912",
+				"method": "GET"
+			}
+		]
+	}
+}
